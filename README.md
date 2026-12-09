@@ -1,2 +1,2 @@
 # Buggy
-I am buggy.  Fix me!
+Buggy was fixed. Yippee!
